@@ -26,7 +26,10 @@ A web-based shopping platform with product management, user authentication and o
 4. In the `includes` folder, copy `config.example.php` to `config.php` and fill in your database details (on XAMPP: host `localhost`, user `root`, empty password).
 5. Open `http://localhost/ecommerce-system/` in your browser.
 
-## Screenshots
+![Home page](screenshots/home.png)
+![Product details](screenshots/product.png)
+![Admin area](screenshots/admin.png)
+![Orders](screenshots/orders.png)
 
 (Add screenshots here)
 
