@@ -43,3 +43,5 @@ The hardest part was connecting the database to the front end so the two could c
 
 While preparing the project for GitHub, I learned to keep database settings out of the public code and to share a clean, runnable project that other people can set up themselves.
 
+**Live demo:** https://vivian-shop.infinityfree.io
+**Demo admin login:** (add a username and password you're happy to share)
