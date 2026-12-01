@@ -31,8 +31,15 @@ A web-based shopping platform with product management, user authentication and o
 ![Admin area](screenshots/admin.png)
 ![Orders](screenshots/orders.png)
 
-(Add screenshots here)
+
 
 ## What I learned
 
-(Write 2 or 3 sentences: for example, how you designed the database or handled login.)
+Building this project taught me how the front end and back end of a web app work together. I designed the MySQL database for products, brands, categories, users, orders and payments, and wrote PHP to connect the pages to it, including login for shoppers and a separate admin area.
+
+I also learned how to build a full shopping flow, from browsing and searching products to the cart, checkout and order tracking, and how to build admin tools for adding, editing and deleting records.
+
+The hardest part was connecting the database to the front end so the two could communicate. Getting the HTML pages to send data to PHP, and getting PHP to read from and write to MySQL correctly, took a lot of testing. I solved it by putting the database connection in one file (`connect.php`) that the pages share, and by testing each feature one at a time until the data flowed properly from the form to the database and back to the page.
+
+While preparing the project for GitHub, I learned to keep database settings out of the public code and to share a clean, runnable project that other people can set up themselves.
+
